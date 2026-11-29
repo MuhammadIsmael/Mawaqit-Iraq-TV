@@ -1,6 +1,6 @@
 const username = "MuhammadIsmael";
 
-const repository = "Mawaqit-Iraq-Launcher-Releases";
+const repository = "Mawaqit-Iraq-TV";
 
 
 const apiUrl =
